@@ -19,7 +19,7 @@ Since in case of options without a parameter, one is usually interested in `IsPr
 ```c#
 bool isVerbose = verbose.Value;
 int maxLineWidth = lineWidth.Value;
-``
+```
 
 Non-option arguments can be retrieved as a string array:
 
